@@ -32,7 +32,7 @@ navigation, content, and the full client request lifecycle. Key areas exercised:
   duplicate prevention, form validation
 - **Localization** — Arabic RTL layout, Hijri vs Gregorian date filtering
 
-Full requirements are in [`docs/SRS-Kellana.docx`](docs/SRS-Kellana.docx).
+The requirements specification belongs to the client and is not published here; test cases reference requirement IDs only.
 
 ---
 
@@ -99,23 +99,20 @@ A GitHub-readable defect list — with reproduction detail for the top issues �
 ## Repository structure
 
 ```
-kellana-mobile-qa/
+kellana-Mob-QC/
 ├── README.md                          ← you are here
 ├── test-cases/
 │   └── Kellana_Mobile_Test_Cases.xlsx ← test suite + traceability matrix + story map
 ├── bug-reports/
 │   └── Kellana_Mobile_Bug_Report.xlsx ← full defect log (Android & iOS)
-├── reports/
-│   └── bug-report-summary.md          ← defect list rendered for GitHub
-└── docs/
-    └── SRS-Kellana.docx               ← software requirements specification (context)
+└── reports/
+    └── bug-report-summary.md          ← defect list rendered for GitHub
 ```
 
 ## How to read this repo
 
 1. Start with the **[defect summary](reports/bug-report-summary.md)** — it renders directly here on GitHub.
 2. Open **`test-cases/`** for the test design, traceability matrix and execution results (download to view in Excel).
-3. Use **`docs/SRS-Kellana.docx`** to see the requirements each case was traced against.
 
 ## Tools & environment
 
